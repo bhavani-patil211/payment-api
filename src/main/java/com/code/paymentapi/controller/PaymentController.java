@@ -35,5 +35,6 @@ public class PaymentController {
         } catch (Exception e) {
             return ResponseEntity.badRequest().build();
         }
+        //  http://localhost:8080/api/payments/bulk-cancel
     }
 }
